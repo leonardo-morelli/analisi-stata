@@ -1,0 +1,42 @@
+{\rtf1\fs24
+\pard\qc
+Tabella riassuntiva delle regressioni effettuate\par
+\trowd\trgaph75\trleft-75\intbl\trqc\clbrdrt\brdrs\cellx5328\clbrdrt\brdrs\cellx6768\clbrdrt\brdrs\cellx8064\clbrdrt\brdrs\cellx9216\clbrdrt\brdrs\cellx10656\clbrdrt\brdrs\cellx11808
+\ql \cell\qc (1)\cell\qc (2)\cell\qc (3)\cell\qc (4)\cell\qc (5)\cell\row
+\trowd\trgaph75\trleft-75\trqc\cellx5328\cellx6768\cellx8064\cellx9216\cellx10656\cellx11808
+\trowd\trgaph75\trleft-75\trqc\clbrdrb\brdrs\cellx5328\clbrdrb\brdrs\cellx6768\clbrdrb\brdrs\cellx8064\clbrdrb\brdrs\cellx9216\clbrdrb\brdrs\cellx10656\clbrdrb\brdrs\cellx11808
+\ql VARIABLES\cell\qc Model 1\cell\qc Model 2\cell\qc Model 3\cell\qc Model 4\cell\qc Model 5\cell\row
+\trowd\trgaph75\trleft-75\trqc\cellx5328\cellx6768\cellx8064\cellx9216\cellx10656\cellx11808
+\ql \cell\qc \cell\qc \cell\qc \cell\qc \cell\qc \cell\row
+\ql Log of GDP per capita\cell\qc 0.236***\cell\qc 0.084***\cell\qc 0.054\cell\qc 0.025\cell\qc 0.012\cell\row
+\ql \cell\qc (0.012)\cell\qc (0.032)\cell\qc (0.042)\cell\qc (0.054)\cell\qc (0.053)\cell\row
+\ql Log of Population\cell\qc \cell\qc \cell\qc \cell\qc -0.069\cell\qc -0.120\cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc (0.125)\cell\qc (0.115)\cell\row
+\ql Average Years of Schooling of Adults\cell\qc \cell\qc \cell\qc \cell\qc -0.000\cell\qc -0.002\cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc (0.023)\cell\qc (0.024)\cell\row
+\ql Population Ages 15-29\cell\qc \cell\qc \cell\qc \cell\qc -0.526\cell\qc \cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc (0.610)\cell\qc \cell\row
+\ql Population Ages 30-44\cell\qc \cell\qc \cell\qc \cell\qc -2.481***\cell\qc \cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc (0.894)\cell\qc \cell\row
+\ql Population Ages 45-59\cell\qc \cell\qc \cell\qc \cell\qc 0.298\cell\qc \cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc (1.298)\cell\qc \cell\row
+\ql Population Ages over 60\cell\qc \cell\qc \cell\qc \cell\qc 0.605\cell\qc \cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc (1.296)\cell\qc \cell\row
+\ql Age Median\cell\qc \cell\qc \cell\qc \cell\qc \cell\qc -0.014\cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc \cell\qc (0.009)\cell\row
+\ql Constant\cell\qc -1.355***\cell\qc \cell\qc \cell\qc \cell\qc \cell\row
+\ql \cell\qc (0.100)\cell\qc \cell\qc \cell\qc \cell\qc \cell\row
+\ql \cell\qc \cell\qc \cell\qc \cell\qc \cell\qc \cell\row
+\ql Observations\cell\qc 958\cell\qc 958\cell\qc 958\cell\qc 680\cell\qc 679\cell\row
+\ql R-squared\cell\qc 0.438\cell\qc 0.020\cell\qc 0.118\cell\qc 0.133\cell\qc 0.115\cell\row
+\ql Country FE\cell\qc NO\cell\qc \cell\qc \cell\qc \cell\qc \cell\row
+\ql Year FE\cell\qc NO\cell\qc \cell\qc \cell\qc \cell\qc \cell\row
+\ql Number of code\cell\qc \cell\qc 150\cell\qc 150\cell\qc 96\cell\qc 95\cell\row
+\ql Fixed effect\cell\qc \cell\qc YES\cell\qc YES\cell\qc YES\cell\qc YES\cell\row
+\trowd\trgaph75\trleft-75\trqc\trbrdrb\brdrs\clbrdrb\brdrs\cellx5328\clbrdrb\brdrs\cellx6768\clbrdrb\brdrs\cellx8064\clbrdrb\brdrs\cellx9216\clbrdrb\brdrs\cellx10656\clbrdrb\brdrs\cellx11808
+\ql Time Effects\cell\qc \cell\qc NO\cell\qc YES\cell\qc YES\cell\qc YES\cell\row
+\pard\qc
+Robust standard errors in parentheses\par
+*** p<0.01, ** p<0.05, * p<0.1\par
+Nelle regressioni stimate con effetti fissi, il termine costante non viene mostrato poiché non è d'interesse primario nella nostra analisi.\par
+}
